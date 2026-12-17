@@ -1,0 +1,8 @@
+site_name: "try"
+site_description: "React TypeScript frontend web application"
+
+nav:
+  - Introduction: index.md
+
+plugins:
+  - techdocs-core
